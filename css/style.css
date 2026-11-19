@@ -633,6 +633,28 @@ footer {
   border-bottom: 4px solid #363e91;
 }
 
+.linkFluxer {
+  background-image: url("/img/svg/fluxer.svg");
+}
+
+.linkFluxer::after {
+  content: "eightyfv#9954";
+  background: no-repeat url("/img/svg/copy.svg") center left;
+  padding-left: 19px;
+  margin-left: auto;
+  line-height: 20px;
+  font-size: 14px;
+  color: rgb(184, 184, 184);
+}
+
+.linkFluxer:hover {
+  border-bottom: 4px solid #4641D9;
+}
+
+.linkFluxer:active {
+  border-bottom: 4px solid #373491;
+}
+
 /* game links */
 .linkosu {
   background-image: url("/img/svg/osu.svg");
