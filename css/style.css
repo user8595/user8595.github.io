@@ -260,7 +260,7 @@ footer {
 
 /* other links frame, homepage exclusive */
 .otherlink-frameico {
-  position:relative;
+  position: relative;
   top: -5px;
   background-color: #00000050;
   transition-duration: 0.2s;
@@ -315,7 +315,6 @@ footer {
   transform: translateY(3px);
   transition-duration: 0.2s;
   box-shadow: 4px 4px 0px 0px rgba(71, 71, 83, 0.4);
-
 }
 
 .contentLink {
@@ -335,6 +334,31 @@ footer {
 
 .cover {
   margin-bottom: 16px;
+}
+
+.contentlabel::after {
+  content: "";
+  position: relative;
+  top: -2.5px;
+  background-color: var(--bg-col);
+  padding: 2px 6px 2px 6px;
+  margin-left: 6px;
+  font-size: 14px;
+}
+
+.legacy-c::after {
+  content: "Legacy";
+  background-color: #523315;
+}
+
+.incomplete-c::after {
+  content: "Incomplete";
+  background-color: #420808;
+}
+
+.wip-c::after {
+  content: "WIP";
+  background-color: #44530d;
 }
 
 .footer {
