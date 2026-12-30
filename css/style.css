@@ -353,7 +353,7 @@ footer {
 
 .incomplete-c::after {
   content: "Incomplete";
-  background-color: #420808;
+  background-color: #5e0f30;
 }
 
 .wip-c::after {
